@@ -12,7 +12,6 @@ header {
     justify-content: space-between;
     align-items: center;
     padding-top: 16px;
-    padding-bottom: 24px;
 }
 
 nav {
@@ -21,6 +20,7 @@ nav {
 }
 
 section {
+    padding-top: 50px;
     padding-bottom: 200px;
 }
 
@@ -29,6 +29,10 @@ h1 {
     font-weight: 900;
     color: #f9faf8;
     margin-bottom: 8px;
+}
+
+h2 {
+    text-align: center;
 }
 
 a {
@@ -72,4 +76,43 @@ header, section {
 
 .hero>div {
     width: 500px;
+}
+
+.skills-container {
+    display: flex;
+    justify-content: space-between;
+    padding-top: 50px;
+}
+
+.skills-container>div {
+    width: 250px;
+    text-align: center;
+}
+
+.skills-container>div>img {
+    width: 250px;
+    border: #3882f6 solid 2px;
+    border-radius: 10px;
+}
+
+.light {
+    background-color: #e5e7eb;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.quote {
+    font-size: 36px;
+    font-weight: 300;
+    color: #1f2937;
+    font-style: italic;
+    margin-top: 150px;
+}
+
+.author {
+    align-self: flex-end;
+    font-weight: bold;
+    margin-top: 24px;
 }

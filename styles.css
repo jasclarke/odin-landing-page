@@ -35,6 +35,10 @@ h2 {
     text-align: center;
 }
 
+h3 {
+    color: #f9faf8;
+}
+
 a {
     text-decoration: none;
     color: #e5e7eb;
@@ -108,11 +112,36 @@ header, section {
     font-weight: 300;
     color: #1f2937;
     font-style: italic;
-    margin-top: 150px;
 }
 
 .author {
     align-self: flex-end;
     font-weight: bold;
     margin-top: 24px;
+}
+
+.cta-section {
+}
+
+.cta-box {
+    display: flex;
+    justify-content: space-around;
+    gap: 216px;
+    background-color: #3882f6;
+    padding: 48px 72px;
+    color: #e5e7eb;
+    border-radius: 10px;
+}
+
+
+.cta-box>button {
+    background-color: transparent;
+    border: #f9faf8 solid 2px;
+    border-radius: 5px;
+    padding: 8px 32px;
+    color: #f9faf8;
+}
+
+.quote, .cta-box {
+    margin-top: 150px;
 }
